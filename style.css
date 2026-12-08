@@ -593,3 +593,48 @@ sup {
 .email,.contact a {
   overflow-wrap: anywhere;
 }
+
+/* PI overview and resource categories: extend the existing visual style. */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  padding: 8px 16px;
+  background: #fff;
+  z-index: 10;
+}
+.skip-link:focus { top: 12px; }
+.research-overview p { max-width: 970px; }
+.research-section .section-heading { flex-wrap: wrap; }
+.research-section .section-heading > span {
+  font-size: 13px;
+  line-height: 1.7;
+}
+.work-doi {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.publication-title { font-weight: 500; }
+.publication-year {
+  color: var(--green);
+  font-size: 21px;
+  margin: 36px 0 8px;
+}
+.citations > p { padding: 26px 0; }
+.resource-category .tools-grid { padding: 0; border: 0; }
+.tool h3 { font: normal 23px/1.3 Georgia, serif; }
+.research-group h3 { font-size: 19px; font-weight: 500; }
+.hero > *, .work > *, .research-grid > * { min-width: 0; }
+.email, .contact a { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .research-section .section-heading > span { display: block; }
+  .resource-category h2 { font-size: 25px; }
+  .work-doi { font-size: 12px; }
+  .portrait figcaption { line-height: 1.7; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
