@@ -395,9 +395,11 @@ footer {
 }
 
 .tool-image img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
+  object-position: center;
 }
 
 .tool-body {
@@ -637,4 +639,17 @@ sup {
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+/* Compact wordmark logos; retain the existing image area. */
+.tool-image:has(.resource-logo) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tool-image img.resource-logo {
+  width: 200px;
+  max-width: 70%;
+  height: auto;
+  max-height: 100%;
 }
